@@ -13,3 +13,10 @@ There are several option :
 In the "1 VS JARVIS" you will be confronted to Jarvis an intelligence artificial that have been developed using the MinMax algorithm and some optimisation.
  
 ![](https://github.com/Remydeme/puissance-4/blob/master/game-pic.png)
+
+##Instal 
+git clone https://github.com/Remydeme/puissance-4.git; make;
+
+### launch the game 
+
+./p4
