@@ -14,9 +14,10 @@ In the "1 VS JARVIS" you will be confronted to Jarvis an intelligence artificial
  
 ![](https://github.com/Remydeme/puissance-4/blob/master/game-pic.png)
 
-##Instal 
+## Instal 
+
 git clone https://github.com/Remydeme/puissance-4.git; make;
 
-### launch the game 
+### Launch the game 
 
 ./p4
